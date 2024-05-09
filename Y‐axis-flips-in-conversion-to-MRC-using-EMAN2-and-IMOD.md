@@ -4,7 +4,7 @@ This was prompted by discussion with David Waterman (https://github.com/dagewa) 
 
 The RELION [source code](https://github.com/3dem/relion) contains an explanation of the problem with MRC files in [lines 227-240](https://github.com/3dem/relion/blob/e5c4835894ea7db4ad4f5b0f4861b33269dbcc77/src/rwTIFF.h#L227-L240) of `src/rwTIFF.h` 
 
-3dmod (from [IMOD](https://bio3d.colorado.edu/imod/)) and e2display.py (from [EMAN2](https://blake.bcm.edu/emanwiki/EMAN2)) display MRC files with the 1st pixel in the image data as the lower left corner of the image. i.e. the file is flipped in Y before display. 
+3dmod (from [IMOD](https://bio3d.colorado.edu/imod/)) and e2display.py (from [EMAN2](https://blake.bcm.edu/emanwiki/EMAN2)) display MRC files with the 1st pixel in the image data as the lower left corner of the image. i.e. data in the file are flipped in Y before display. 
 
 `relion_display` does not do this and like `dials.image_viewer` interprets MRC files following the FEI/ThermoFisher convention - Appendix C [here](https://www.ccpem.ac.uk/downloads/EPU_user_manual_AppendixCfordistribution.pdf) - where the 1st pixel value in the file is shown at the top left corner of the image. 
 
