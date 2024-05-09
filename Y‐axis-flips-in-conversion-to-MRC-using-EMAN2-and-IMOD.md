@@ -74,4 +74,4 @@ EMAN2 https://groups.google.com/g/eman2/c/Pk10hlyUiaY/m/F14iEENGAAAJ
 
 IMOD https://forum.image.sc/t/mrc-files-are-read-in-flipped-in-y/2454
 
-I suggest for 3D ED data no-one should use EMAN2 or IMOD to convert images to MRC format unless they now the resulting files will only be used within these programs. 
+I suggest for 3D ED data no-one should use EMAN2 or IMOD to convert images to MRC format unless they know the resulting files will only be used within these programs. 
