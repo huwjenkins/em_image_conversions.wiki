@@ -19,7 +19,7 @@ A picture tells a thousand words... I started with a (16 bit) TIFF made in GIMP.
 <img width="1737" alt="Screenshot 2024-05-09 at 20 25 57" src="https://github.com/huwjenkins/em_image_conversions/assets/12660582/193013c8-1407-409b-ba1f-a68073acd43e">
 
 
-As can be seen only RELION flips the Y-axis.
+As can be seen only RELION flips the Y-axis. This is correct as 0,0 is bottom left in `e2display.py` and `3dmod` but top left in `relion_display`.
 
 ### MRC display
 
