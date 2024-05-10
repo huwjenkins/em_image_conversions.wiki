@@ -8,7 +8,7 @@ The RELION [source code](https://github.com/3dem/relion) contains an explanation
 
 `relion_display` does not do this and like `dials.image_viewer` interprets MRC files following the FEI/ThermoFisher convention - Appendix C [here](https://www.ccpem.ac.uk/downloads/EPU_user_manual_AppendixCfordistribution.pdf) - where the 1st pixel value in the file is shown at the top left corner of the image. 
 
-Because of this confusion RELION flips the Y-axis when it reads/writes TIFF files. This means that a MRC file written from IMOD/EMAN2 will display in `relion_display` with the same orientation as a TIFF file but *both* will be flipped in Y. 
+Because of this confusion RELION flips the Y-axis when it reads/writes TIFF files. This means that a MRC file written from IMOD/EMAN2 will display in `relion_display` with the same orientation as a TIFF file but *both* will appear to be flipped in Y. 
 
 ## Examples
 
@@ -19,7 +19,7 @@ A picture tells a thousand words... I started with a (16 bit) TIFF made in GIMP.
 <img width="1737" alt="Screenshot 2024-05-09 at 20 25 57" src="https://github.com/huwjenkins/em_image_conversions/assets/12660582/193013c8-1407-409b-ba1f-a68073acd43e">
 
 
-As can be seen only RELION flips the Y-axis. This is correct as 0,0 is bottom left in `e2display.py` and `3dmod` but top left in `relion_display`.
+As can be seen it appears only RELION flips the Y-axis. This is correct as 0,0 is bottom left in `e2display.py` and `3dmod` but top left in `relion_display`. As 0,0 was top left in the original TIFF file (see left hand image) in fact all 3 programs have flipped the Y-axis compared to the TIFF definition. 
 
 ### MRC display
 
