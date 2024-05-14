@@ -16,7 +16,7 @@ Because of this confusion many cryoEM programs flip the slow axis when convertin
 
 I started with a (16 bit) TIFF made in GIMP. Displaying this file with `tifffile` and `matplotlib` shows that 0,0 is the top left corner. 
 
-<img width="323" alt="Original TIFF" src="https://github.com/huwjenkins/em_image_conversions/assets/12660582/780d5e57-8133-489f-8262-33c991601ab1">
+<img width="322" alt="Original TIFF" src="https://github.com/huwjenkins/em_image_conversions/assets/12660582/56f13152-4f47-44bc-9731-32f380d98fd5">
 
 
 Opening this file in `e2display.py` from EMAN2 or `3dmod` from IMOD has 0,0 at the bottom left corner i.e. the image is flipped in Y. 
